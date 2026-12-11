@@ -5,17 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="K R Sarang - Personal Portfolio">
     <title>K R Sarang - Portfolio</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%230c0c0e'/><text x='50' y='52' font-family='Arial, sans-serif' font-size='26' font-weight='bold' fill='%234361ee' text-anchor='middle' dominant-baseline='middle'>KRS</text></svg>">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230E2931'/><text x='50' y='55' font-family='sans-serif' font-size='26' font-weight='700' fill='%23E2E2E0' text-anchor='middle' dominant-baseline='middle'>KRS</text></svg>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Custom Cursor -->
-    <div id="cursor-dot"></div>
-    <div id="cursor-ring"></div>
-
     <!-- Nav backdrop overlay -->
     <div class="nav-backdrop" id="nav-backdrop"></div>
 
@@ -31,32 +27,61 @@
     <nav class="navbar">
         <div class="container">
             <a href="#home" class="nav-brand">K R Sarang</a>
-            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#certificates">Certificates</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            <div class="nav-right">
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#certificates">Certificates</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section class="hero" id="home">
         <canvas id="hero-canvas"></canvas>
-        <div class="container">
-            <div class="hero-label">> HELLO! I'M SARANG</div>
-            <h1 class="hero-title">A Data Science Student<br><span id="typed-text"></span><span class="cursor">|</span></h1>
-            <p class="hero-subtitle">I'm a aspiring Data Analyst who is eager to learn and grow.<br>I try to find Creative Solutions to real-world Problems.</p>
-            <div class="hero-cta">
-                <a href="#projects" class="btn-primary">View My Work</a>
-                <a href="#contact" class="btn-secondary">Get In Touch</a>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-label">> HELLO! I'M SARANG</div>
+                <h1 class="hero-title">A Data Science Student<br><span id="typed-text"></span><span class="cursor">|</span></h1>
+                <p class="hero-subtitle">I'm a aspiring Data Analyst who is eager to learn and grow.<br>I try to find Creative Solutions to real-world Problems.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">View My Work ↗</a>
+                    <a href="#contact" class="btn-secondary">Get In Touch ↗</a>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <svg viewBox="0 0 320 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero-wireframe">
+                    <!-- Main Isometric Cube -->
+                    <polygon points="185,28 265,72 265,162 185,206 105,162 105,72" stroke="currentColor" stroke-opacity="0.35" stroke-width="1.2" fill="rgba(226,226,224,0.03)"/>
+                    <polyline points="105,72 185,116 265,72" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.2"/>
+                    <line x1="185" y1="116" x2="185" y2="206" stroke="currentColor" stroke-opacity="0.4" stroke-width="1.2"/>
+                    <polyline points="105,162 185,118 265,162" stroke="currentColor" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 3"/>
+                    <line x1="185" y1="28" x2="185" y2="118" stroke="currentColor" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="3 3"/>
+                    <!-- Secondary Small Cube Left -->
+                    <polygon points="62,140 102,162 102,206 62,228 22,206 22,162" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2" fill="rgba(43,117,116,0.12)"/>
+                    <polyline points="22,162 62,184 102,162" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.2"/>
+                    <line x1="62" y1="184" x2="62" y2="228" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.2"/>
+                    <!-- Floating Small Cube Bottom Right -->
+                    <polygon points="248,188 278,204 278,238 248,254 218,238 218,204" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.2" fill="rgba(134,18,17,0.16)"/>
+                    <polyline points="218,204 248,220 278,204" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.2"/>
+                    <line x1="248" y1="220" x2="248" y2="254" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.2"/>
+                    <!-- Wireframe Nodes -->
+                    <circle cx="185" cy="28" r="2.5" fill="currentColor" fill-opacity="0.7"/>
+                    <circle cx="265" cy="72" r="2.5" fill="currentColor" fill-opacity="0.7"/>
+                    <circle cx="105" cy="72" r="2.5" fill="currentColor" fill-opacity="0.7"/>
+                    <circle cx="185" cy="206" r="2.5" fill="currentColor" fill-opacity="0.7"/>
+                    <circle cx="62" cy="140" r="2" fill="currentColor" fill-opacity="0.7"/>
+                    <circle cx="248" cy="188" r="2" fill="currentColor" fill-opacity="0.7"/>
+                </svg>
             </div>
         </div>
     </section>
@@ -72,11 +97,8 @@
                     I aim to solve complex problems and am constantly seeking opportunities to improve my knowledge and skills in the ever-evolving field of data science.<br>
                     I have Experience in working with data through internships and academic projects, where I have applied my skills to real-world scenarios.<br>
                     They are Detailed below. Feel free to explore my portfolio to learn more about my work and experiences.
-                </p>
-
-
                     </p>
-                    <a href="https://docs.google.com/document/d/1DT2LcQ0_vZYbeE4lU6W0NMwmON5oXBp1/edit?usp=sharing&ouid=118091442162666759291&rtpof=true&sd=true" target="_blank" class="download-resume">Download Resume</a>
+                    <a href="https://docs.google.com/document/d/1DT2LcQ0_vZYbeE4lU6W0NMwmON5oXBp1/edit?usp=sharing&ouid=118091442162666759291&rtpof=true&sd=true" target="_blank" class="download-resume">Download Resume ↗</a>
 
                     <div class="about-stats">
                         <div class="stat-item">
@@ -107,12 +129,12 @@
                 <div class="skill-card">
                     <div class="skill-icon">
                         <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient></defs>
-                            <rect x="8" y="36" width="10" height="20" rx="2" stroke="url(#g1)" stroke-width="2.5"/>
-                            <rect x="22" y="24" width="10" height="32" rx="2" stroke="url(#g1)" stroke-width="2.5"/>
-                            <rect x="36" y="14" width="10" height="42" rx="2" stroke="url(#g1)" stroke-width="2.5"/>
-                            <rect x="50" y="28" width="10" height="28" rx="2" stroke="url(#g1)" stroke-width="2.5"/>
-                            <path d="M6 58h54" stroke="url(#g1)" stroke-width="2" stroke-linecap="round"/>
+                            <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E2E2E0"/><stop offset="100%" stop-color="#2B7574"/></linearGradient></defs>
+                            <rect x="8" y="36" width="10" height="20" rx="2" stroke="url(#g1)" stroke-width="2"/>
+                            <rect x="22" y="24" width="10" height="32" rx="2" stroke="url(#g1)" stroke-width="2"/>
+                            <rect x="36" y="14" width="10" height="42" rx="2" stroke="url(#g1)" stroke-width="2"/>
+                            <rect x="50" y="28" width="10" height="28" rx="2" stroke="url(#g1)" stroke-width="2"/>
+                            <path d="M6 58h54" stroke="url(#g1)" stroke-width="1.5" stroke-linecap="round"/>
                             <circle cx="13" cy="30" r="3" fill="url(#g1)"/>
                             <circle cx="27" cy="18" r="3" fill="url(#g1)"/>
                             <circle cx="41" cy="8" r="3" fill="url(#g1)"/>
@@ -125,18 +147,18 @@
                 <div class="skill-card">
                     <div class="skill-icon">
                         <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient></defs>
-                            <circle cx="32" cy="10" r="5" stroke="url(#g2)" stroke-width="2.5"/>
-                            <circle cx="10" cy="38" r="5" stroke="url(#g2)" stroke-width="2.5"/>
-                            <circle cx="54" cy="38" r="5" stroke="url(#g2)" stroke-width="2.5"/>
-                            <circle cx="32" cy="54" r="5" stroke="url(#g2)" stroke-width="2.5"/>
-                            <circle cx="32" cy="32" r="7" stroke="url(#g2)" stroke-width="2.5"/>
-                            <line x1="32" y1="15" x2="32" y2="25" stroke="url(#g2)" stroke-width="2"/>
-                            <line x1="14" y1="35" x2="25" y2="29" stroke="url(#g2)" stroke-width="2"/>
-                            <line x1="50" y1="35" x2="39" y2="29" stroke="url(#g2)" stroke-width="2"/>
-                            <line x1="32" y1="39" x2="32" y2="49" stroke="url(#g2)" stroke-width="2"/>
-                            <line x1="14" y1="41" x2="27" y2="50" stroke="url(#g2)" stroke-width="2"/>
-                            <line x1="50" y1="41" x2="37" y2="50" stroke="url(#g2)" stroke-width="2"/>
+                            <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E2E2E0"/><stop offset="100%" stop-color="#2B7574"/></linearGradient></defs>
+                            <circle cx="32" cy="10" r="5" stroke="url(#g2)" stroke-width="2"/>
+                            <circle cx="10" cy="38" r="5" stroke="url(#g2)" stroke-width="2"/>
+                            <circle cx="54" cy="38" r="5" stroke="url(#g2)" stroke-width="2"/>
+                            <circle cx="32" cy="54" r="5" stroke="url(#g2)" stroke-width="2"/>
+                            <circle cx="32" cy="32" r="7" stroke="url(#g2)" stroke-width="2"/>
+                            <line x1="32" y1="15" x2="32" y2="25" stroke="url(#g2)" stroke-width="1.5"/>
+                            <line x1="14" y1="35" x2="25" y2="29" stroke="url(#g2)" stroke-width="1.5"/>
+                            <line x1="50" y1="35" x2="39" y2="29" stroke="url(#g2)" stroke-width="1.5"/>
+                            <line x1="32" y1="39" x2="32" y2="49" stroke="url(#g2)" stroke-width="1.5"/>
+                            <line x1="14" y1="41" x2="27" y2="50" stroke="url(#g2)" stroke-width="1.5"/>
+                            <line x1="50" y1="41" x2="37" y2="50" stroke="url(#g2)" stroke-width="1.5"/>
                         </svg>
                     </div>
                     <h3>Machine Learning</h3>
@@ -145,15 +167,15 @@
                 <div class="skill-card">
                     <div class="skill-icon">
                         <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient></defs>
-                            <path d="M6 52 L18 34 L28 42 L40 18 L54 28" stroke="url(#g3)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M6 52 L18 34 L28 42 L40 18 L54 28 L54 52 Z" fill="url(#g3)" fill-opacity="0.08"/>
+                            <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E2E2E0"/><stop offset="100%" stop-color="#2B7574"/></linearGradient></defs>
+                            <path d="M6 52 L18 34 L28 42 L40 18 L54 28" stroke="url(#g3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M6 52 L18 34 L28 42 L40 18 L54 28 L54 52 Z" fill="url(#g3)" fill-opacity="0.06"/>
                             <circle cx="18" cy="34" r="3" fill="url(#g3)"/>
                             <circle cx="28" cy="42" r="3" fill="url(#g3)"/>
                             <circle cx="40" cy="18" r="3" fill="url(#g3)"/>
                             <circle cx="54" cy="28" r="3" fill="url(#g3)"/>
-                            <path d="M6 52 h52" stroke="url(#g3)" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M8 52 V10" stroke="url(#g3)" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M6 52 h52" stroke="url(#g3)" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M8 52 V10" stroke="url(#g3)" stroke-width="1.5" stroke-linecap="round"/>
                         </svg>
                     </div>
                     <h3>Data Visualization</h3>
@@ -162,12 +184,12 @@
                 <div class="skill-card">
                     <div class="skill-icon">
                         <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient></defs>
-                            <ellipse cx="32" cy="14" rx="18" ry="7" stroke="url(#g4)" stroke-width="2.5"/>
-                            <path d="M14 14 v12 c0 3.87 8.06 7 18 7s18-3.13 18-7 V14" stroke="url(#g4)" stroke-width="2.5"/>
-                            <path d="M14 26 v12 c0 3.87 8.06 7 18 7s18-3.13 18-7 V26" stroke="url(#g4)" stroke-width="2.5"/>
-                            <path d="M32 33 v14" stroke="url(#g4)" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 2"/>
-                            <path d="M32 47 l-5 5 M32 47 l5 5" stroke="url(#g4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E2E2E0"/><stop offset="100%" stop-color="#2B7574"/></linearGradient></defs>
+                            <ellipse cx="32" cy="14" rx="18" ry="7" stroke="url(#g4)" stroke-width="2"/>
+                            <path d="M14 14 v12 c0 3.87 8.06 7 18 7s18-3.13 18-7 V14" stroke="url(#g4)" stroke-width="2"/>
+                            <path d="M14 26 v12 c0 3.87 8.06 7 18 7s18-3.13 18-7 V26" stroke="url(#g4)" stroke-width="2"/>
+                            <path d="M32 33 v14" stroke="url(#g4)" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 2"/>
+                            <path d="M32 47 l-5 5 M32 47 l5 5" stroke="url(#g4)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                     </div>
                     <h3>Data Engineering</h3>
@@ -177,23 +199,43 @@
 
             <!-- Skills Ticker -->
             <div class="skills-ticker">
-                <div class="ticker-content">
-                    <span>Python ◆</span>
-                    <span>SQL ◆</span>
-                    <span>TensorFlow ◆</span>
-                    <span>PyTorch ◆</span>
-                    <span>Scikit-learn ◆</span>
-                    <span>Pandas ◆</span>
-                    <span>NumPy ◆</span>
-                    <span>Matplotlib ◆</span>
-                    <span>Seaborn ◆</span>
-                    <span>Tableau ◆</span>
-                    <span>Power BI ◆</span>
-                    <span>Jupyter ◆</span>
-                    <span>Apache Spark ◆</span>
-                    <span>Hadoop ◆</span>
-                    <span>MongoDB ◆</span>
-                    <span>Git ◆</span>
+                <div class="ticker-track">
+                    <div class="ticker-content">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>TensorFlow</span>
+                        <span>PyTorch</span>
+                        <span>Scikit-learn</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Matplotlib</span>
+                        <span>Seaborn</span>
+                        <span>Tableau</span>
+                        <span>Power BI</span>
+                        <span>Jupyter</span>
+                        <span>Apache Spark</span>
+                        <span>Hadoop</span>
+                        <span>MongoDB</span>
+                        <span>Git</span>
+                    </div>
+                    <div class="ticker-content" aria-hidden="true">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>TensorFlow</span>
+                        <span>PyTorch</span>
+                        <span>Scikit-learn</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Matplotlib</span>
+                        <span>Seaborn</span>
+                        <span>Tableau</span>
+                        <span>Power BI</span>
+                        <span>Jupyter</span>
+                        <span>Apache Spark</span>
+                        <span>Hadoop</span>
+                        <span>MongoDB</span>
+                        <span>Git</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -206,19 +248,19 @@
             <h2 class="section-title-large">Below are some of the major projects that I have worked on - </h2>
             <div class="projects-grid">
                 <div class="project-card">
-                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="project-image">
                         <div class="project-placeholder">
-                            <svg viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg" width="88" height="88">
-                                <circle cx="45" cy="45" r="38" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-                                <rect x="24" y="46" width="42" height="31" rx="7" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.55)" stroke-width="2"/>
-                                <path d="M33 46 V34 A12 12 0 0 1 57 34 V46" stroke="rgba(255,255,255,0.75)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-                                <circle cx="45" cy="60" r="4.5" fill="rgba(255,255,255,0.75)"/>
-                                <rect x="43" y="63" width="4" height="7" rx="2" fill="rgba(255,255,255,0.75)"/>
+                            <svg viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg" width="64" height="64">
+                                <circle cx="45" cy="45" r="38" stroke="currentColor" stroke-opacity="0.18" stroke-width="1"/>
+                                <rect x="24" y="46" width="42" height="31" rx="7" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.65" stroke-width="2"/>
+                                <path d="M33 46 V34 A12 12 0 0 1 57 34 V46" stroke="currentColor" stroke-opacity="0.9" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                                <circle cx="45" cy="60" r="4.5" fill="currentColor" fill-opacity="0.9"/>
+                                <rect x="43" y="63" width="4" height="7" rx="2" fill="currentColor" fill-opacity="0.9"/>
                             </svg>
                         </div>
                     </div>
                     <div class="project-content">
-                        <a href="https://github.com/SarangKR/Internship---Python-Programming" target="_blank" class="project-link">◆ VIEW PROJECT ◆</a>
+                        <a href="https://github.com/SarangKR/Internship---Python-Programming" target="_blank" class="project-link">VIEW PROJECT ↗</a>
                         <h3>Online Auction System</h3>
                         <p>An Online Auction System that helps to create auctions and bid on auctioned items using a user login system that uses password hashing to provide higher levels of security.</p>
                         <div class="project-tags">
@@ -229,18 +271,18 @@
                     </div>
                 </div>
                 <div class="project-card">
-                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="project-image">
                         <div class="project-placeholder">
-                            <svg viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg" width="88" height="88">
-                                <path d="M12 18 Q12 8 22 8 L68 8 Q78 8 78 18 L78 52 Q78 62 68 62 L46 62 L33 77 L33 62 L22 62 Q12 62 12 52 Z" fill="rgba(255,255,255,0.13)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
-                                <circle cx="34" cy="33" r="4.5" fill="rgba(255,255,255,0.8)"/>
-                                <circle cx="56" cy="33" r="4.5" fill="rgba(255,255,255,0.8)"/>
-                                <path d="M30 46 Q45 58 60 46" stroke="rgba(255,255,255,0.8)" stroke-width="3" stroke-linecap="round" fill="none"/>
+                            <svg viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg" width="64" height="64">
+                                <path d="M12 18 Q12 8 22 8 L68 8 Q78 8 78 18 L78 52 Q78 62 68 62 L46 62 L33 77 L33 62 L22 62 Q12 62 12 52 Z" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.65" stroke-width="2"/>
+                                <circle cx="34" cy="33" r="4.5" fill="currentColor" fill-opacity="0.9"/>
+                                <circle cx="56" cy="33" r="4.5" fill="currentColor" fill-opacity="0.9"/>
+                                <path d="M30 46 Q45 58 60 46" stroke="currentColor" stroke-opacity="0.9" stroke-width="3" stroke-linecap="round" fill="none"/>
                             </svg>
                         </div>
                     </div>
                     <div class="project-content">
-                        <a href="https://github.com/SarangKR/Internship---Data-Science-AIML-/tree/main/Sentiment%20Analysis" target="_blank" class="project-link">◆ VIEW PROJECT ◆</a>
+                        <a href="https://github.com/SarangKR/Internship---Data-Science-AIML-/tree/main/Sentiment%20Analysis" target="_blank" class="project-link">VIEW PROJECT ↗</a>
                         <h3>Sentiment Analysis</h3>
                         <p>Developed a sentiment analysis model that processes and analyzes text data to determine the sentiment expressed (either positive or negative), using natural language processing techniques.</p>
                         <div class="project-tags">
@@ -252,22 +294,22 @@
                     </div>
                 </div>
                 <div class="project-card">
-                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <div class="project-image">
                         <div class="project-placeholder">
-                            <svg viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg" width="88" height="88">
-                                <rect x="12" y="18" width="66" height="54" rx="5" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.45)" stroke-width="2"/>
-                                <rect x="4" y="25" width="11" height="9" rx="2" fill="rgba(255,255,255,0.45)"/>
-                                <rect x="4" y="41" width="11" height="9" rx="2" fill="rgba(255,255,255,0.45)"/>
-                                <rect x="4" y="57" width="11" height="9" rx="2" fill="rgba(255,255,255,0.45)"/>
-                                <rect x="75" y="25" width="11" height="9" rx="2" fill="rgba(255,255,255,0.45)"/>
-                                <rect x="75" y="41" width="11" height="9" rx="2" fill="rgba(255,255,255,0.45)"/>
-                                <rect x="75" y="57" width="11" height="9" rx="2" fill="rgba(255,255,255,0.45)"/>
-                                <path d="M36 32 L36 58 L62 45 Z" fill="rgba(255,255,255,0.8)"/>
+                            <svg viewBox="0 0 90 90" fill="none" xmlns="http://www.w3.org/2000/svg" width="64" height="64">
+                                <rect x="12" y="18" width="66" height="54" rx="5" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.65" stroke-width="2"/>
+                                <rect x="4" y="25" width="11" height="9" rx="2" fill="currentColor" fill-opacity="0.5"/>
+                                <rect x="4" y="41" width="11" height="9" rx="2" fill="currentColor" fill-opacity="0.5"/>
+                                <rect x="4" y="57" width="11" height="9" rx="2" fill="currentColor" fill-opacity="0.5"/>
+                                <rect x="75" y="25" width="11" height="9" rx="2" fill="currentColor" fill-opacity="0.5"/>
+                                <rect x="75" y="41" width="11" height="9" rx="2" fill="currentColor" fill-opacity="0.5"/>
+                                <rect x="75" y="57" width="11" height="9" rx="2" fill="currentColor" fill-opacity="0.5"/>
+                                <path d="M36 32 L36 58 L62 45 Z" fill="currentColor" fill-opacity="0.9"/>
                             </svg>
                         </div>
                     </div>
                     <div class="project-content">
-                        <a href="https://github.com/SarangKR/Internship---Data-Science-AIML-/tree/main/Movie%20Recommendation%20System" target="_blank" class="project-link">◆ VIEW PROJECT ◆</a>
+                        <a href="https://github.com/SarangKR/Internship---Data-Science-AIML-/tree/main/Movie%20Recommendation%20System" target="_blank" class="project-link">VIEW PROJECT ↗</a>
                         <h3>Movie Recommendation System</h3>
                         <p>Developed a Movie Recommendation model that recommends new movies to users based on their watch history using techniques like Cosine Similarity.</p>
                         <div class="project-tags">
@@ -280,7 +322,7 @@
                 </div>
             </div>
             <div class="projects-footer">
-                <a href="https://github.com/SarangKR" target="_blank" class="see-all-link">See All Projects ◆</a>
+                <a href="https://github.com/SarangKR" target="_blank" class="see-all-link">See All Projects ↗</a>
             </div>
         </div>
     </section>
@@ -300,7 +342,7 @@
                         <li>Gained knowledge on Hashing in Python for user security</li>
                     </ul>
                     <div class="certificate-link-container">
-                        <a href="https://drive.google.com/file/d/1FZtaI6qrTZ-TXHzBp40pw7YIWTsQveD9/view?usp=sharing" target="_blank" class="certificate-link">◆ View Certificate ◆</a>
+                        <a href="https://drive.google.com/file/d/1FZtaI6qrTZ-TXHzBp40pw7YIWTsQveD9/view?usp=sharing" target="_blank" class="certificate-link">View Certificate ↗</a>
                     </div>
                 </div>
                 <div class="experience-card">
@@ -313,7 +355,7 @@
                         <li>Attained Proficiency in Python, Machine Learning, NLTK, and Sklearn</li>
                     </ul>
                     <div class="certificate-link-container">
-                        <a href="https://drive.google.com/file/d/1FZNcEXdSRDeG_wrpDcXh3VCmCQmpACNA/view?usp=sharing" target="_blank" class="certificate-link">◆ View Certificate ◆</a>
+                        <a href="https://drive.google.com/file/d/1FZNcEXdSRDeG_wrpDcXh3VCmCQmpACNA/view?usp=sharing" target="_blank" class="certificate-link">View Certificate ↗</a>
                     </div>
                 </div>
             </div>
@@ -329,53 +371,53 @@
                 <div class="certificate-card">
                     <div class="certificate-icon">
                         <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs><linearGradient id="cert1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient></defs>
-                            <rect x="3" y="5" width="42" height="30" rx="3" stroke="url(#cert1)" stroke-width="2"/>
-                            <rect x="7" y="18" width="7" height="13" rx="1" fill="url(#cert1)" fill-opacity="0.25" stroke="url(#cert1)" stroke-width="1.5"/>
-                            <rect x="17" y="12" width="7" height="19" rx="1" fill="url(#cert1)" fill-opacity="0.25" stroke="url(#cert1)" stroke-width="1.5"/>
-                            <rect x="27" y="15" width="7" height="16" rx="1" fill="url(#cert1)" fill-opacity="0.25" stroke="url(#cert1)" stroke-width="1.5"/>
-                            <rect x="37" y="9" width="7" height="22" rx="1" fill="url(#cert1)" fill-opacity="0.25" stroke="url(#cert1)" stroke-width="1.5"/>
-                            <path d="M21 35 L21 42 M27 35 L27 42" stroke="url(#cert1)" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M14 42 L34 42" stroke="url(#cert1)" stroke-width="2" stroke-linecap="round"/>
+                            <defs><linearGradient id="cert1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E2E2E0"/><stop offset="100%" stop-color="#2B7574"/></linearGradient></defs>
+                            <rect x="3" y="5" width="42" height="30" rx="3" stroke="url(#cert1)" stroke-width="1.5"/>
+                            <rect x="7" y="18" width="7" height="13" rx="1" fill="url(#cert1)" fill-opacity="0.15" stroke="url(#cert1)" stroke-width="1.2"/>
+                            <rect x="17" y="12" width="7" height="19" rx="1" fill="url(#cert1)" fill-opacity="0.15" stroke="url(#cert1)" stroke-width="1.2"/>
+                            <rect x="27" y="15" width="7" height="16" rx="1" fill="url(#cert1)" fill-opacity="0.15" stroke="url(#cert1)" stroke-width="1.2"/>
+                            <rect x="37" y="9" width="7" height="22" rx="1" fill="url(#cert1)" fill-opacity="0.15" stroke="url(#cert1)" stroke-width="1.2"/>
+                            <path d="M21 35 L21 42 M27 35 L27 42" stroke="url(#cert1)" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M14 42 L34 42" stroke="url(#cert1)" stroke-width="1.5" stroke-linecap="round"/>
                         </svg>
                     </div>
                     <h3>Power BI Certification</h3>
                     <div class="certificate-issuer">Udemy - Maven Analytics</div>
                     <div class="certificate-date">Sep 2025</div>
-                    <a href="https://www.udemy.com/certificate/UC-fd849bff-e597-41ff-b53f-f97c8999bfa9/" target="_blank" class="certificate-view-link">◆ View Credential</a>
+                    <a href="https://www.udemy.com/certificate/UC-fd849bff-e597-41ff-b53f-f97c8999bfa9/" target="_blank" class="certificate-view-link">View Credential ↗</a>
                 </div>
                 <div class="certificate-card">
                     <div class="certificate-icon">
                         <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs><linearGradient id="cert2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient></defs>
-                            <path d="M10 30 Q4 30 4 22 Q4 14 12 14 Q13 7 22 7 Q30 7 32 13 Q40 13 40 21 Q40 30 32 30 Z" stroke="url(#cert2)" stroke-width="2" fill="none"/>
-                            <path d="M22 17 L24 21 L28 21 L25 24 L26 28 L22 26 L18 28 L19 24 L16 21 L20 21 Z" fill="url(#cert2)" fill-opacity="0.4" stroke="url(#cert2)" stroke-width="1.2"/>
-                            <circle cx="12" cy="37" r="2.5" fill="url(#cert2)" fill-opacity="0.7"/>
-                            <circle cx="24" cy="41" r="2.5" fill="url(#cert2)" fill-opacity="0.7"/>
-                            <circle cx="36" cy="37" r="2.5" fill="url(#cert2)" fill-opacity="0.7"/>
+                            <defs><linearGradient id="cert2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E2E2E0"/><stop offset="100%" stop-color="#2B7574"/></linearGradient></defs>
+                            <path d="M10 30 Q4 30 4 22 Q4 14 12 14 Q13 7 22 7 Q30 7 32 13 Q40 13 40 21 Q40 30 32 30 Z" stroke="url(#cert2)" stroke-width="1.5" fill="none"/>
+                            <path d="M22 17 L24 21 L28 21 L25 24 L26 28 L22 26 L18 28 L19 24 L16 21 L20 21 Z" fill="url(#cert2)" fill-opacity="0.25" stroke="url(#cert2)" stroke-width="1"/>
+                            <circle cx="12" cy="37" r="2.5" fill="url(#cert2)" fill-opacity="0.5"/>
+                            <circle cx="24" cy="41" r="2.5" fill="url(#cert2)" fill-opacity="0.5"/>
+                            <circle cx="36" cy="37" r="2.5" fill="url(#cert2)" fill-opacity="0.5"/>
                         </svg>
                     </div>
                     <h3>Generative AI Certification</h3>
                     <div class="certificate-issuer">Amazon Web Services</div>
                     <div class="certificate-date">July 2025</div>
-                    <a href="https://drive.google.com/file/d/1coKQKKyN6ubiXEQyAwFkAJFPuNe3rsnD/view?usp=sharing" target="_blank" class="certificate-view-link">◆ View Credential</a>
+                    <a href="https://drive.google.com/file/d/1coKQKKyN6ubiXEQyAwFkAJFPuNe3rsnD/view?usp=sharing" target="_blank" class="certificate-view-link">View Credential ↗</a>
                 </div>
                 <div class="certificate-card">
                     <div class="certificate-icon">
                         <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs><linearGradient id="cert3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c4b5fd"/><stop offset="100%" stop-color="#fcd34d"/></linearGradient></defs>
-                            <path d="M4 42 L4 6" stroke="url(#cert3)" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M4 42 L44 42" stroke="url(#cert3)" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M10 34 L17 22 L24 28 L32 12" stroke="url(#cert3)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <circle cx="37" cy="18" r="8" stroke="url(#cert3)" stroke-width="2"/>
-                            <path d="M43 24 L48 30" stroke="url(#cert3)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
-                            <circle cx="37" cy="18" r="3" fill="url(#cert3)" fill-opacity="0.55"/>
+                            <defs><linearGradient id="cert3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E2E2E0"/><stop offset="100%" stop-color="#2B7574"/></linearGradient></defs>
+                            <path d="M4 42 L4 6" stroke="url(#cert3)" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M4 42 L44 42" stroke="url(#cert3)" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M10 34 L17 22 L24 28 L32 12" stroke="url(#cert3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="37" cy="18" r="8" stroke="url(#cert3)" stroke-width="1.5"/>
+                            <path d="M43 24 L48 30" stroke="url(#cert3)" stroke-width="2" stroke-linecap="round" fill="none"/>
+                            <circle cx="37" cy="18" r="3" fill="url(#cert3)" fill-opacity="0.35"/>
                         </svg>
                     </div>
                     <h3>TCS Job Sim for Data Visualization</h3>
                     <div class="certificate-issuer">Forage - Tata Consultancy Services</div>
                     <div class="certificate-date">May 2025</div>
-                    <a href="https://drive.google.com/file/d/16NxPy5Pj19VEeO7kHdn_UbWybW0xZdNP/view?usp=sharing" target="_blank" class="certificate-view-link">◆ View Credential</a>
+                    <a href="https://drive.google.com/file/d/16NxPy5Pj19VEeO7kHdn_UbWybW0xZdNP/view?usp=sharing" target="_blank" class="certificate-view-link">View Credential ↗</a>
                 </div>
             </div>
         </div>
@@ -517,49 +559,49 @@
 
         function initParticles() {
             particles = [];
-            const count = Math.floor((canvas.width * canvas.height) / 7000);
+            const count = Math.floor((canvas.width * canvas.height) / 18000);
             for (let i = 0; i < count; i++) {
-                const isAccent = Math.random() > 0.7;
+                const isAccent = Math.random() > 0.6;
                 particles.push({
                     x: Math.random() * canvas.width,
                     y: Math.random() * canvas.height,
-                    r: Math.random() * 2.5 + 0.5,
-                    dx: (Math.random() - 0.5) * 0.5,
-                    dy: (Math.random() - 0.5) * 0.5,
-                    alpha: Math.random() * 0.6 + 0.2,
-                    pink: isAccent
+                    r: Math.random() * 1.8 + 0.3,
+                    dx: (Math.random() - 0.5) * 0.25,
+                    dy: (Math.random() - 0.5) * 0.25,
+                    alpha: Math.random() * 0.15 + 0.05,
+                    warm: isAccent
                 });
             }
         }
         initParticles();
+
+        const particleColors = ['rgba(226, 226, 224,', 'rgba(43, 117, 116,'];
 
         function drawParticles() {
             ctx.clearRect(0, 0, canvas.width, canvas.height);
             particles.forEach(p => {
                 ctx.beginPath();
                 ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-                ctx.fillStyle = p.pink
-                    ? `rgba(251, 146, 60, ${p.alpha})`
-                    : `rgba(139, 92, 246, ${p.alpha})`;
+                ctx.fillStyle = p.warm
+                    ? `${particleColors[0]} ${p.alpha * 1.5})`
+                    : `${particleColors[1]} ${p.alpha * 1.5})`;
                 ctx.fill();
                 p.x += p.dx;
                 p.y += p.dy;
                 if (p.x < 0 || p.x > canvas.width) p.dx *= -1;
                 if (p.y < 0 || p.y > canvas.height) p.dy *= -1;
             });
-            // draw connecting lines
+            // subtle connecting lines
             for (let i = 0; i < particles.length; i++) {
                 for (let j = i + 1; j < particles.length; j++) {
                     const dist = Math.hypot(particles[i].x - particles[j].x, particles[i].y - particles[j].y);
-                    if (dist < 130) {
+                    if (dist < 120) {
                         ctx.beginPath();
                         ctx.moveTo(particles[i].x, particles[i].y);
                         ctx.lineTo(particles[j].x, particles[j].y);
-                        const alpha = 0.22 * (1 - dist / 130);
-                        ctx.strokeStyle = particles[i].pink || particles[j].pink
-                            ? `rgba(251, 146, 60, ${alpha})`
-                            : `rgba(139, 92, 246, ${alpha})`;
-                        ctx.lineWidth = 0.6;
+                        const alpha = 0.08 * (1 - dist / 120);
+                        ctx.strokeStyle = `${particleColors[0]} ${alpha * 0.9})`;
+                        ctx.lineWidth = 0.5;
                         ctx.stroke();
                     }
                 }
@@ -585,43 +627,6 @@
         }
         type();
 
-        /* ── Card Tilt Effect ── */
-        document.querySelectorAll('.skill-card, .project-card, .certificate-card').forEach(card => {
-            card.addEventListener('mousemove', e => {
-                const rect = card.getBoundingClientRect();
-                const x = (e.clientX - rect.left) / rect.width - 0.5;
-                const y = (e.clientY - rect.top) / rect.height - 0.5;
-                card.style.transform = `perspective(600px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg) translateY(-8px)`;
-            });
-            card.addEventListener('mouseleave', () => {
-                card.style.transform = '';
-            });
-        });
-
-        /* ── Custom Cursor ── */
-        const cursorDot = document.getElementById('cursor-dot');
-        const cursorRing = document.getElementById('cursor-ring');
-        if (cursorDot && cursorRing) {
-            let rX = 0, rY = 0, mX = 0, mY = 0;
-            document.addEventListener('mousemove', e => {
-                mX = e.clientX;
-                mY = e.clientY;
-                cursorDot.style.transform = `translate(calc(${mX}px - 50%), calc(${mY}px - 50%))`;
-                cursorDot.classList.add('active');
-                cursorRing.classList.add('active');
-            });
-            (function animRing() {
-                rX += (mX - rX) * 0.12;
-                rY += (mY - rY) * 0.12;
-                cursorRing.style.transform = `translate(calc(${rX}px - 50%), calc(${rY}px - 50%))`;
-                requestAnimationFrame(animRing);
-            })();
-            document.querySelectorAll('a, button, .skill-card, .project-card, .certificate-card, .experience-card').forEach(el => {
-                el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
-                el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
-            });
-        }
-
         /* ── Spotlight Card Effect ── */
         document.querySelectorAll('.skill-card, .project-card, .experience-card, .certificate-card').forEach(card => {
             card.addEventListener('mousemove', e => {
@@ -629,17 +634,6 @@
                 card.style.setProperty('--sx', (e.clientX - r.left) + 'px');
                 card.style.setProperty('--sy', (e.clientY - r.top) + 'px');
             });
-        });
-
-        /* ── Magnetic Buttons ── */
-        document.querySelectorAll('.btn-primary, .btn-secondary, .download-resume').forEach(btn => {
-            btn.addEventListener('mousemove', e => {
-                const r = btn.getBoundingClientRect();
-                const x = (e.clientX - r.left - r.width / 2) * 0.22;
-                const y = (e.clientY - r.top - r.height / 2) * 0.22;
-                btn.style.transform = `translate(${x}px, ${y}px) translateY(-3px)`;
-            });
-            btn.addEventListener('mouseleave', () => { btn.style.transform = ''; });
         });
 
         /* ── Stats Counter ── */
