@@ -535,6 +535,42 @@ section {
     backdrop-filter: blur(6px);
 }
 
+.about-split {
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 3rem;
+}
+
+.about-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-wireframe {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    color: var(--mist-white);
+    filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.3));
+}
+
+.section-header-split {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.header-wireframe {
+    width: 200px;
+    height: auto;
+    color: var(--mist-white);
+    flex-shrink: 0;
+}
+
 .about-content {
     max-width: 100%;
     text-align: left;
@@ -1201,8 +1237,14 @@ section {
         grid-template-columns: 1fr;
     }
 
-    .hero-visual {
+    .hero-visual,
+    .about-visual,
+    .header-wireframe {
         display: none;
+    }
+
+    .about-split {
+        grid-template-columns: 1fr;
     }
 
     .skills-grid {
